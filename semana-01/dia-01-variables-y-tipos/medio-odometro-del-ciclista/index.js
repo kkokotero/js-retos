@@ -10,3 +10,9 @@ function minutosTotales(minutos){
 }
 
 console.log(minutosTotales(90));
+
+function calcularVelocidad(km, min){
+  return Number((km / (min/60)).toFixed(1))
+}
+
+console.log(calcularVelocidad(60, 5));
