@@ -3,3 +3,10 @@ function kilometroAMilla(km) {
 }
 
 console.log(kilometroAMilla(69));
+
+
+function minutosTotales(minutos){
+  return `${Math.floor(minutos/60)} h ${minutos%60} min` 
+}
+
+console.log(minutosTotales(90));
