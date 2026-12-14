@@ -78,13 +78,11 @@ Los tres primeros casos son del enunciado; los dos últimos son propios.
 
 | # | Entrada | Resultado esperado | Resultado obtenido |
 | --- | --- | --- | --- |
-| 1 | `km = 42.5`, `minutos = 125` | `Recorrido: 42.5 km (26.41 mi) \| Duración: 2 h 5 min \| Velocidad: 20.4 km/h.` | Pendiente de ejecutar `node index.js` |
-| 2 | `km = 10`, `minutos = 60` | `Recorrido: 10 km (6.21 mi) \| Duración: 1 h 0 min \| Velocidad: 10 km/h.` | Pendiente de ejecutar `node index.js` |
-| 3 | `km = 0`, `minutos = 45` | `Recorrido: 0 km (0 mi) \| Duración: 0 h 45 min \| Velocidad: 0 km/h.` | Pendiente de ejecutar `node index.js` |
-| 4 | `km = 15`, `minutos = 90` | `Recorrido: 15 km (9.32 mi) \| Duración: 1 h 30 min \| Velocidad: 10 km/h.` | Pendiente de ejecutar `node index.js` |
-| 5 | `km = 7.3`, `minutos = 35` | `Recorrido: 7.3 km (4.54 mi) \| Duración: 0 h 35 min \| Velocidad: 12.5 km/h.` | Pendiente de ejecutar `node index.js` |
-
-> La columna **Obtenido** se completa al implementar `index.js` y ejecutar cada caso cambiando las dos constantes. Los resultados esperados ya están calculados con las fórmulas anteriores.
+| 1 | `km = 42.5`, `minutos = 125` | `Recorrido: 42.5 km (26.41 mi) \| Duración: 2 h 5 min \| Velocidad: 20.4 km/h.` | Recorrido: 42.5 km (26.41 Millas) Duración: 2 h 5 min Velocidad: 20.4 km/h |
+| 2 | `km = 10`, `minutos = 60` | `Recorrido: 10 km (6.21 mi) \| Duración: 1 h 0 min \| Velocidad: 10 km/h.` | Recorrido: 10 km (6.21 Millas) Duración: 1 h 0 min Velocidad: 10 km/h |
+| 3 | `km = 0`, `minutos = 45` | `Recorrido: 0 km (0 mi) \| Duración: 0 h 45 min \| Velocidad: 0 km/h.` | Recorrido: 0 km (0 Millas) Duración: 0 h 45 min Velocidad: 0 km/h |
+| 4 | `km = 15`, `minutos = 90` | `Recorrido: 15 km (9.32 mi) \| Duración: 1 h 30 min \| Velocidad: 10 km/h.` | Recorrido: 15 km (9.32 Millas) Duración: 1 h 30 min Velocidad: 10 km/h |
+| 5 | `km = 7.3`, `minutos = 35` | `Recorrido: 7.3 km (4.54 mi) \| Duración: 0 h 35 min \| Velocidad: 12.5 km/h.` | Recorrido: 7.3 km (4.54 Millas) Duración: 0 h 35 min Velocidad: 12.5 km/h |
 
 ## Complejidad
 

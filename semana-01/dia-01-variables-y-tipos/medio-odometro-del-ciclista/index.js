@@ -16,7 +16,7 @@ function kilometroAMilla(km) {
  * @returns {string}
  */
 function minutosTotales(min) {
-  const hora = Math.round(min / Sixty);
+  const hora = Math.floor(min / Sixty);
   const minutos = min % Sixty;
 
   return `${hora} h ${minutos} min`;
@@ -53,3 +53,5 @@ function resumen(km, min) {
 console.log(resumen(42.5, 125));
 console.log(resumen(10, 60));
 console.log(resumen(0, 45));
+console.log(resumen(15, 90));
+console.log(resumen(7.3, 35));
