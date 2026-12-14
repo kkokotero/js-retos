@@ -1,5 +1,5 @@
-const MILLAS = 0.621371;
-const SIXTY = 60;
+const Millas = 0.621371;
+const Sixty = 60;
 
 /**
  *
@@ -7,7 +7,7 @@ const SIXTY = 60;
  * @returns {number}
  */
 function kilometroAMilla(km) {
-  return Number((km * MILLAS).toFixed(2));
+  return Number((km * Millas).toFixed(2));
 }
 
 /**
@@ -16,8 +16,8 @@ function kilometroAMilla(km) {
  * @returns {string}
  */
 function minutosTotales(min) {
-  const hora = Math.floor(min / SIXTY);
-  const minutos = min % SIXTY;
+  const hora = Math.round(min / Sixty);
+  const minutos = min % Sixty;
 
   return `${hora} h ${minutos} min`;
 }
@@ -29,7 +29,7 @@ function minutosTotales(min) {
  * @returns {number}
  */
 function calcularVelocidad(km, min) {
-  return Number((km / (min / SIXTY)).toFixed(1));
+  return Number((km / (min / Sixty)).toFixed(1));
 }
 
 /**
