@@ -5,8 +5,8 @@ function kilometroAMilla(km) {
 console.log(kilometroAMilla(69));
 
 
-function minutosTotales(minutos){
-  return `${Math.floor(minutos/60)} h ${minutos%60} min` 
+function minutosTotales(min){
+  return `${Math.floor(min/60)} h ${min%60} min` 
 }
 
 console.log(minutosTotales(90));
@@ -16,3 +16,18 @@ function calcularVelocidad(km, min){
 }
 
 console.log(calcularVelocidad(60, 5));
+
+function resumen(km,min){
+  return `
+    RESUMEN:
+
+    Recorrido: ${km} km (${kilometroAMilla(km)} Millas)
+    Duración: ${minutosTotales(min)}
+    Velocidad: ${calcularVelocidad(km,min)} km/h
+    ---------------------------------------
+    ` 
+}
+
+console.log(resumen(0, 45));
+
+
