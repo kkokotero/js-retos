@@ -28,7 +28,7 @@ Cada reto indica en su propio README qué constantes de entrada cambiar para pro
 
 Miembros del equipo:
 
-- David Norberto Chavarría Henao
+- David Chavarría Henao
 - Laura Sofía Agudelo Morales
 - Jheivy Stiven Moreno Silva
 - Andrés Felipe Cardona Gil
