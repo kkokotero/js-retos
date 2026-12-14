@@ -31,3 +31,4 @@ Miembros del equipo:
 - David Norberto Chavarría Henao
 - Laura Sofía Agudelo Morales
 - Jheivy Stiven Moreno Silva
+- Andrés Felipe Cardona Gil
