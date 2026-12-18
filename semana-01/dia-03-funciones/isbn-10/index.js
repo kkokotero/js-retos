@@ -22,9 +22,9 @@ function esIsbn10Valido(isbn) {
 
 console.assert(esIsbn10Valido("0306406152") === true, "ISBN invalido: 0306406152");
 console.assert(esIsbn10Valido("123456789X") === true, "ISBN invalido: 123456789X");
-console.assert(esIsbn10Valido("0306406153") === true, "ISBN invalido: 0306406153");
-console.assert(esIsbn10Valido("12345") === true, "ISBN invalido: 12345");
-console.assert(esIsbn10Valido("X123456789") === true, "ISBN invalido: X123456789");
+console.assert(esIsbn10Valido("0306406153") === false, "ISBN valido: 0306406153");
+console.assert(esIsbn10Valido("12345") === false, "ISBN valido: 12345");
+console.assert(esIsbn10Valido("X123456789") === false, "ISBN valido: X123456789");
 
 console.assert(esIsbn10Valido("0000000000") === true, "ISBN invalido: 0000000000");
-console.assert(esIsbn10Valido("123456789H") === true, "ISBN invalido: 123456789H");
+console.assert(esIsbn10Valido("123456789H") === false, "ISBN valido: 123456789H");

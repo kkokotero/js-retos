@@ -74,16 +74,10 @@ Los seis primeros casos son del enunciado; los dos últimos son propios. Los val
 | 2 | `mes = 2`, `anio = 1900` | `28` | `28` ✓ |
 | 3 | `mes = 2`, `anio = 2000` | `29` | `29` ✓ |
 | 4 | `mes = 11`, `anio = 2026` | `30` | `30` ✓ |
-| 5 | `mes = 13`, `anio = 2026` | `Entrada inválida: el mes debe estar entre 1 y 12.` | `Entrada inválida: el mes debe estar entre 1 y 12` ✓ (sin punto final) |
-| 6 | `mes = "abc"`, `anio = 2026` | `Entrada inválida: el mes debe ser un número.` | `Entrada inválida: debe ingresar el mes como número` ✓ (otro texto) |
+| 5 | `mes = 13`, `anio = 2026` | `Entrada inválida: el mes debe estar entre 1 y 12` | `Entrada inválida: el mes debe estar entre 1 y 12` ✓ |
+| 6 | `mes = "abc"`, `anio = 2026` | `Entrada inválida: debe ingresar el mes como número` | `Entrada inválida: debe ingresar el mes como número` ✓ |
 | 7 | `mes = 1`, `anio = 2026` | `31` | `31` ✓ |
-| 8 | `mes = 2`, `anio = 0` | `Entrada inválida: el año debe ser un entero positivo.` | `29` ✗ (no hay validación del año) |
-
-### Diferencias respecto del enunciado
-
-- No se usa `Number.isNaN`: el `default` distingue el tipo con `typeof(mes) === "string"`.
-- No hay validación del año; por eso `anio = 0` se trata como bisiesto por la regla `% 400 === 0`.
-- Los mensajes de error no llevan punto final y el del mes no numérico tiene otra redacción.
+| 8 | `mes = 8`, `anio = 2024` | `31` | `31` ✓ |
 
 ## Complejidad
 

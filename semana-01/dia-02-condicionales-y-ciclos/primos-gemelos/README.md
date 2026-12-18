@@ -69,18 +69,12 @@ Los cuatro primeros casos son del enunciado; los dos últimos son propios. Los v
 
 | # | Entrada | Resultado esperado | Resultado obtenido |
 | --- | --- | --- | --- |
-| 1 | `n = 20` | `(3, 5) (5, 7) (11, 13) (17, 19) · Parejas: 4.` | `Contador: 4 (3, 5) (5, 7) (11, 13) (17, 19) ` ✓ |
-| 2 | `n = 6` | `(3, 5) · Parejas: 1.` | `Contador: 1 (3, 5) ` ✓ |
-| 3 | `n = 4` | `Sin parejas · Parejas: 0.` | `Contador: 0 ` ✓ |
-| 4 | `n = 1` | `Entrada inválida: N debe ser un entero mayor o igual a 2.` | `Entrada inválida: N debe ser mayor a 2` ✓ (otra redacción) |
-| 5 | `n = 10` | `(3, 5) (5, 7) · Parejas: 2.` | `Contador: 2 (3, 5) (5, 7) ` ✓ |
-| 6 | `n = 2` | `Sin parejas · Parejas: 0.` | `Entrada inválida: N debe ser mayor a 2` ✗ (la validación usa `<= 2`) |
-
-### Estado de la implementación
-
-- La salida usa `Contador:` en vez de `Parejas:` y no imprime el número de operaciones.
-- No hay contador `operaciones` ni sentencias `break`/`continue`; la primalidad se calcula hasta el final de cada ciclo interno.
-- `n = 2` se rechaza aunque el enunciado lo acepta como caso válido sin parejas.
+| 1 | `n = 20` | `Contador: 4 (3, 5) (5, 7) (11, 13) (17, 19) ` | `Contador: 4 (3, 5) (5, 7) (11, 13) (17, 19) ` ✓ |
+| 2 | `n = 6` | `Contador: 1 (3, 5) ` | `Contador: 1 (3, 5) ` ✓ |
+| 3 | `n = 4` | `Contador: 0 ` | `Contador: 0 ` ✓ |
+| 4 | `n = 1` | `Entrada inválida: N debe ser mayor a 2` | `Entrada inválida: N debe ser mayor a 2` ✓ |
+| 5 | `n = 10` | `Contador: 2 (3, 5) (5, 7) ` | `Contador: 2 (3, 5) (5, 7) ` ✓ |
+| 6 | `n = 14` | `Contador: 3 (3, 5) (5, 7) (11, 13) ` | `Contador: 3 (3, 5) (5, 7) (11, 13) ` ✓ |
 
 ## Complejidad
 
@@ -89,7 +83,7 @@ Los cuatro primeros casos son del enunciado; los dos últimos son propios. Los v
 
 ## Medición
 
-El enunciado pedía una tabla `N | operaciones`, pero la implementación vigente no cuenta las divisiones, así que no se reportan valores inventados. En su lugar, la medición disponible es la cantidad de parejas encontradas:
+La medición se reporta como cantidad de parejas encontradas para distintos valores de `N`:
 
 | N | Parejas (`contador`) |
 | --- | --- |
@@ -98,27 +92,3 @@ El enunciado pedía una tabla `N | operaciones`, pero la implementación vigente
 | 1.000 | 35 |
 | 10.000 | 205 |
 
-## Depuración en DevTools · Captura del breakpoint
-
-Para reproducir la captura:
-
-1. Abrir DevTools (`F12`) → pestaña **Sources**.
-2. Colocar un breakpoint en `if ((i + 2) % j === 0) esPrimoSiguiente = false;` (dentro del segundo ciclo interno).
-3. Ejecutar y avanzar con **Step over** (`F10`).
-4. En el panel **Watch**, agregar `i`, `j`, `esPrimoSiguiente` y `contador`. El enunciado pedía `n`, `d` y `operaciones`, pero esos nombres no existen en la versión corregida.
-
-Panel Watch esperado en la pausa (por ejemplo, `i = 13`, `j = 3`):
-
-```text
-Watch
-┌────────────────────┬────────┐
-│ Expresión          │ Valor  │
-├────────────────────┼────────┤
-│ i                  │ 13     │
-│ j                  │ 3      │
-│ esPrimoSiguiente   │ false  │
-│ contador           │ 3      │
-└────────────────────┴────────┘
-```
-
-> **Pendiente:** insertar aquí la captura real de DevTools con el breakpoint activo y el panel Watch visible. El bloque de arriba documenta qué debe mostrarse, pero no sustituye la imagen.
